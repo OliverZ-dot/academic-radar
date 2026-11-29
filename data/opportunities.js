@@ -1,105 +1,72 @@
-// 机会数据源。每日自动化更新于 2026-11-28：基于 11/27 分支；OR 复核 LoyalAgents/LAUT≈11/28 11:59 UTC、Agentic_Labs≈11/28 11:00 UTC（仍开，约11小时）；官网 AoE 已过；DataCon 官网报名延至 11/30；新增 NDSS STALA + WASST@WWW；腾位归档 BlueDot Frontier / Deep Field EOI；主列表 25 条。
+// 机会数据源。每日自动化更新于 2026-11-29：基于 11/28 分支；OR 复核 LoyalAgents/LAUT/Agentic_Labs 均 InvitationExpired（归档）；Lexsi 决赛材料至 11/28 23:59 AoE（≈今天 11:59 UTC）；新增 NDSS SafeOSE Hackathon（延期至 12/4）+ SafeOSE Paper + LAST-X；挑战杯补淮安大学/首经贸；主列表 25 条。
 // tags: A=学术产出 B=公开曝光 C=资源网络 D=履历里程碑
-const LAST_UPDATED = "2026-11-28";
+const LAST_UPDATED = "2026-11-29";
 
 const OPPORTUNITIES = [
   // ---- 今日最紧迫 ----
-  {
-    title: "AAAI-27 Workshop · Agentic Laboratories（Agentic Labs）",
-    type: "会议 Workshop",
-    tags: ["A", "B", "C"],
-    deadline: "2026-11-28",
-    deadlineLabel: "官网 Nov 27 23:00 AoE 已过；OpenReview due ≈11/28 11:00 UTC（今天·约11小时；alias Agentic_Labs；tmdate 11/19 16:38 未再改）；通知约 12/2；会期 2027-02-22/23 蒙特利尔",
-    matchScore: 5,
-    status: "开放中（OR 今天截止·约11小时）",
-    link: "https://siavashhkh.github.io/agentic-labs-aaai27/",
-    note: "今天 11:00 UTC 前把可复现实验/工具链短文投 openreview.net/group?id=AAAI.org/2027/Workshop/Agentic_Labs；若赶不上则改盯 AICS fast track（约 12/2）与 STALA（12/11）。"
-  },
-  {
-    title: "AAAI-27 Workshop · LoyalAgents（Who Does Your AI Agent Work For?）",
-    type: "会议 Workshop",
-    tags: ["A", "B", "C"],
-    deadline: "2026-11-28",
-    deadlineLabel: "官网 Nov 27 AoE 已过；OpenReview due ≈11/28 11:59 UTC（今天·约12小时；alias LoyalAgents；tmdate 11/21 14:43 未再改）；通知 12/9；camera-ready 1/15；会期 2027-02-22/23 蒙特利尔",
-    matchScore: 5,
-    status: "开放中（OR 今天截止·约12小时）",
-    link: "https://loyalagents.github.io/aaai27/",
-    note: "agent 忠诚/权限门控/委托身份，贴合 TOPOSHIELD。今天 11:59 UTC 前把 ≤8 页草稿投 openreview.net/group?id=AAAI.org/2027/Workshop/LoyalAgents（双盲非归档）。"
-  },
-  {
-    title: "AAAI-27 Workshop · LAUT（LLM Agents Under Threat in Cyberspace）",
-    type: "会议 Workshop",
-    tags: ["A", "B", "C"],
-    deadline: "2026-11-28",
-    deadlineLabel: "官网 Nov 27 AoE 已过；OpenReview due ≈11/28 11:59 UTC（今天·约12小时；alias LAUT；tmdate 11/20 11:19 未再改）；通知 12/2；会期 2027-02-22/23 蒙特利尔",
-    matchScore: 5,
-    status: "开放中（OR 今天截止·约12小时）",
-    link: "https://llm-agents-under-threat.github.io/",
-    note: "直打 prompt injection / tool misuse / multi-agent collusion。与 LoyalAgents 并行：今天 11:59 UTC 前投 ≤7 页短文到 openreview.net/group?id=AAAI.org/2027/Workshop/LAUT。"
-  },
   {
     title: "Lexsi · AI Safety and Alignment Hackathon（× Cohere Labs / Hugging Face）",
     type: "黑客松/演讲",
     tags: ["B", "C", "D"],
     deadline: "2026-11-28",
-    deadlineLabel: "报名 11/8 已关；初稿 11/15 AoE 已过；短名单约 11/18；决赛材料/视频至 11/28 23:59 AoE（今天）；终审 11/29–30；公布约 11/30",
+    deadlineLabel: "报名 11/8 已关；初稿 11/15 AoE 已过；短名单约 11/18；决赛材料/视频至 11/28 23:59 AoE（≈今天 11:59 UTC·约12小时）；终审 11/29–30；公布约 11/30",
     matchScore: 5,
-    status: "进行中（决赛材料今天截止）",
+    status: "进行中（决赛材料约12小时截止）",
     link: "https://hackathon.lexsi.ai/",
-    note: "若已进短名单：今天 AoE 前终交 Demo 视频/幻灯与 HF artifacts；未进/未报则改打 Threat Intel 12/4–6 与 Agent Attribution 12/11–13。"
-  },
-  {
-    title: "DataCon2026 · 大数据安全分析竞赛（秋季赛）",
-    type: "竞赛",
-    tags: ["B", "C", "D"],
-    deadline: "2026-11-30 / 2026-12-06",
-    deadlineLabel: "官网报名已延至 11/9–11/30（约2天；第三方仍写 11/28，以官网为准）；秋季赛 12/1–12/6；答辩官网仍待定（第三方约 12/14–15）；春季赛约 2027-04；赛道含 APT 日志分析智能体 / 漏洞环境复现 / GEO",
-    matchScore: 5,
-    status: "开放报名（约2天）",
-    link: "https://www.datacon.org.cn/datacon2026",
-    note: "官网已把报名延到 11/30：今天务必在 datacon.org.cn 完成注册并组队（≤3人），优先选 APT 智能体赛道；获奖可拿蚂蚁/腾讯TSRC/奇安信内推。"
-  },
-  {
-    title: "BlueDot Impact · Technical AI Safety Course（下一期 cohort）",
-    type: "演讲/论坛",
-    tags: ["A", "B", "C"],
-    deadline: "2026-11-29 / 2026-12-06",
-    deadlineLabel: "下一窗：part-time 约 12/7–1/17 申请至 11/29（约1天）；intensive 12/14–19 申请至 12/6；再下一 intensive 1/4–9 申请至 12/27；另有 part-time 1/18–2/28 申请至 1/10；免费；需具备 LLM 训练/微调基础",
-    matchScore: 5,
-    status: "开放中（下一窗约1天）",
-    link: "https://bluedot.org/courses/technical-ai-safety",
-    note: "今天优先申 11/29 part-time；若赶不上则改 12/6 intensive。结课后衔接 Technical AI Safety Project Sprint（申请至 12/27）。"
+    note: "若已进短名单：今天 11:59 UTC 前终交 Demo 视频/幻灯与 HF artifacts；未进/未报则改打 SafeOSE Hackathon（至 12/4）与 Threat Intel 12/4–6。"
   },
   {
     title: "AI Safety Camp · Virtual 2027（第12届 · 队员申请）",
     type: "导师匹配 Mentorship",
     tags: ["A", "B", "C"],
     deadline: "2026-11-29",
-    deadlineLabel: "队员申请已开–11/29 截止（约1天；项目榜已上线 32 个）；队长选人至 12/20；Opening weekend 2027-01-09/10；项目期 01-12 至 04-23；Final presentations 04-24–26（线上，≥10h/周）",
+    deadlineLabel: "队员申请已开–今天 11/29 截止（最后一天；项目榜已上线 32 个）；队长选人至 12/20；Opening weekend 2027-01-09/10；项目期 01-12 至 04-23；Final presentations 04-24–26（线上，≥10h/周）",
     matchScore: 5,
-    status: "开放中（约1天）",
+    status: "开放中（今天截止）",
     link: "https://www.aisafety.camp/",
-    note: "今天打开 aisafety.camp 浏览 32 个项目，优先勾 agent security / multi-agent / eval，按 ≥10h/周 写一页动机+可复用代码/论文证据并投出。"
+    note: "今天务必打开 aisafety.camp 浏览 32 个项目，优先勾 agent security / multi-agent / eval，按 ≥10h/周 写一页动机+可复用代码/论文证据并投出。"
+  },
+  {
+    title: "BlueDot Impact · Technical AI Safety Course（下一期 cohort）",
+    type: "演讲/论坛",
+    tags: ["A", "B", "C"],
+    deadline: "2026-11-29 / 2026-12-06",
+    deadlineLabel: "下一窗：part-time 约 12/7–1/17 申请至今天 11/29；intensive 12/14–19 申请至 12/6；再下一 intensive 1/4–9 申请至 12/27；另有 part-time 1/18–2/28 申请至 1/10；免费；需具备 LLM 训练/微调基础",
+    matchScore: 5,
+    status: "开放中（part-time 今天截止）",
+    link: "https://bluedot.org/courses/technical-ai-safety",
+    note: "今天优先申 11/29 part-time；若赶不上则改 12/6 intensive。结课后衔接 Technical AI Safety Project Sprint（申请至 12/27）。"
+  },
+  {
+    title: "DataCon2026 · 大数据安全分析竞赛（秋季赛）",
+    type: "竞赛",
+    tags: ["B", "C", "D"],
+    deadline: "2026-11-30 / 2026-12-06",
+    deadlineLabel: "官网报名 11/9–11/30（约1天；第三方仍可能写 11/28，以官网为准）；秋季赛 12/1–12/6；答辩官网仍待定（第三方约 12/14–15）；春季赛约 2027-04；赛道含 APT 日志分析智能体 / 漏洞环境复现 / GEO",
+    matchScore: 5,
+    status: "开放报名（约1天）",
+    link: "https://www.datacon.org.cn/datacon2026",
+    note: "明天 11/30 前务必在 datacon.org.cn 完成注册并组队（≤3人），优先选 APT 智能体赛道；获奖可拿蚂蚁/腾讯TSRC/奇安信内推。"
   },
   {
     title: "AAAI-27 Student Scholar / Volunteer Program",
     type: "Travel Grant",
     tags: ["B", "C", "D"],
     deadline: "2026-11-30 / 2026-12-04",
-    deadlineLabel: "申请 11/30 12:01 AM ET 开放–12/4 11:59 PM ET 截止（约2天开窗）；需全日制在读 + AAAI 会员 + 已向会议投稿 + 导师推荐信；会期 2027-02-16–23 蒙特利尔",
+    deadlineLabel: "申请 11/30 12:01 AM ET 开放–12/4 11:59 PM ET 截止（约1天开窗）；需全日制在读 + AAAI 会员 + 已向会议投稿 + 导师推荐信；会期 2027-02-16–23 蒙特利尔",
     matchScore: 4,
-    status: "即将开放（约2天）",
+    status: "即将开放（约1天）",
     link: "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/",
-    note: "若今天把 LoyalAgents/LAUT/Agentic_Labs 投出，即满足「已向会议投稿」。本周办好 AAAI 会员并请导师起草推荐信；开窗当天投，且勿提前注册会议以免丢掉免费注册。"
+    note: "若已投 AAAI workshop 即满足「已向会议投稿」。本周办好 AAAI 会员并请导师起草推荐信；开窗当天投，且勿提前注册会议以免丢掉免费注册。"
   },
   {
     title: "ICLR 2027 · Blog Posts Track",
     type: "顶会",
     tags: ["A", "B"],
     deadline: "2026-12-01",
-    deadlineLabel: "Abstract & Submission 12/1 23:59 AoE（约4天）；通知 2027-03-01；camera-ready merge 03/15；录用可在主会海报展示；每人最多 2 篇；正文须以人类写作为主",
+    deadlineLabel: "Abstract & Submission 12/1 23:59 AoE（约3天）；通知 2027-03-01；camera-ready merge 03/15；录用可在主会海报展示；每人最多 2 篇；正文须以人类写作为主",
     matchScore: 4,
-    status: "开放中（约4天）",
+    status: "开放中（约3天）",
     link: "https://iclr.cc/Conferences/2027/CallForBlogPosts",
     note: "主会投稿已关后的低门槛学术曝光：把 agent 安全/reasoning 负结果或新直觉写成可读博客。今天选定 1 个选题并建 OpenReview+匿名 GitHub PR 草稿，12/1 AoE 前双通道提交。"
   },
@@ -110,9 +77,20 @@ const OPPORTUNITIES = [
     deadline: "2026-12-02",
     deadlineLabel: "常规投稿 11/20 AoE / OR ≈11/21 已关（InvitationExpired）；AAAI 拒稿 fast track 约 12/2 AoE（submission instruction TBD）；通知 12/11；会期 2027-02 蒙特利尔",
     matchScore: 5,
-    status: "常规窗已关（盯 fast track·约4天）",
+    status: "常规窗已关（盯 fast track·约3天）",
     link: "http://aics.site/AICS2027/cfp.html",
-    note: "常规 OR 已关。若有 AAAI-27 主会拒稿且主题贴 AI 系统安全/红队/多智能体安全：盯官网 12/2 fast track 投稿说明（非匿名）；否则优先打 STALA（12/11）与 WASST（1/4）。"
+    note: "常规 OR 已关。若有 AAAI-27 主会拒稿且主题贴 AI 系统安全/红队/多智能体安全：盯官网 12/2 fast track 投稿说明（非匿名）；否则优先打 STALA（12/11）与 SafeOSE Paper（12/10）。"
+  },
+  {
+    title: "NDSS SafeOSE '27 · Open-Source AI Security Hackathon【新增】",
+    type: "黑客松/演讲",
+    tags: ["B", "C", "D"],
+    deadline: "2026-12-04",
+    deadlineLabel: "原 11/30 AoE 已延至 12/4 AoE（约5天）；HotCRP：safeose27-hackathon.hotcrp.com；一等奖 $2500；优胜可受邀 NDSS SafeOSE 报告并进会刊；会期 2027-03-22 首尔",
+    matchScore: 5,
+    status: "开放中（延期至12/4·约5天）【新增】",
+    link: "https://safe-ose.github.io/hackathons.html",
+    note: "直打开源 agent 生态安全（NLIP/身份/统一控制点/MCP 边界）。今天在 HotCRP 开稿：选 Area 03（统一控制点安全扩展）或 Area 06（权限委托），准备 ≤5 页 ACM 报告+开源仓库+3–5 分钟 demo，12/4 AoE 前投出。"
   },
   {
     title: "Apart Research · Threat Intelligence & Threat Modelling Hackathon（× SL5）",
@@ -121,20 +99,31 @@ const OPPORTUNITIES = [
     deadline: "2026-12-04 至 2026-12-06",
     deadlineLabel: "活动 12/4–6；提交截止 12/6 AoE；线上为主；线下 hub：San Francisco SL5（周六日）+ Bengaluru（AI Safety India）；与 Security Level 5 合办",
     matchScore: 5,
-    status: "开放报名（约6天）",
+    status: "开放报名（约5天）",
     link: "https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026",
-    note: "用 LLM 规模化威胁情报/威胁建模——直接贴 AI Security。今天报名（可选 SF/Bengaluru hub）；Lexsi 决赛后优先预留 12/4–6，起草 1 页 AI-assisted threat model 提纲。"
+    note: "用 LLM 规模化威胁情报/威胁建模——直接贴 AI Security。今天报名（可选 SF/Bengaluru hub）；与 SafeOSE Hackathon 同日收尾，二选一深做或分轨并行。"
   },
   {
-    title: "NDSS 2027 Workshop · STALA（Security Testing and Assurance for LLMs and Agents）【新增】",
+    title: "NDSS 2027 Workshop · SafeOSE（Security, Privacy, and Trust in Open-Source Ecosystems）【新增】",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-10",
+    deadlineLabel: "论文截止 12/10 AoE（约11天）；通知 2027-01-27；camera-ready 02/08；会期 2027-03-22 首尔；HotCRP：safeose27.hotcrp.com；≤8 页双盲",
+    matchScore: 5,
+    status: "开放中（约11天）【新增】",
+    link: "https://www.ndss-symposium.org/ndss2027/submissions/cfp-safeose/",
+    note: "主题含开源 AI/agent 生态、MCP/A2A、身份与委托——与 TOPOSHIELD 高度重合。今天注册 HotCRP，把协议/供应链/权限边界工作改写成 ≤8 页匿名稿，12/10 AoE 前投出；可与黑客松成果互补。"
+  },
+  {
+    title: "NDSS 2027 Workshop · STALA（Security Testing and Assurance for LLMs and Agents）",
     type: "会议 Workshop",
     tags: ["A", "B", "C"],
     deadline: "2026-12-11",
-    deadlineLabel: "投稿截止 12/11 23:59 AoE（约13天）；通知 2027-02-01；camera-ready 02/19；会期 2027-03-22 首尔（NDSS 同期）；HotCRP：stala27.hotcrp.com",
+    deadlineLabel: "投稿截止 12/11 23:59 AoE（约12天）；通知 2027-02-01；camera-ready 02/19；会期 2027-03-22 首尔（NDSS 同期）；HotCRP：stala27.hotcrp.com",
     matchScore: 5,
-    status: "开放中（约13天）【新增】",
+    status: "开放中（约12天）",
     link: "https://www.ndss-symposium.org/ndss2027/submissions/cfp-stala/",
-    note: "安全顶会 NDSS 附属 workshop，主题直打 agent hijacking/MCP/红队/测试覆盖——比治理课更对口。今天注册 HotCRP，选定 full(≤8页)或 short(≤4页) 匿名稿，把 TOPOSHIELD/评测工作改写成威胁模型+实验证据稿，12/11 AoE 前投 stala27.hotcrp.com。"
+    note: "安全顶会 NDSS 附属 workshop，主题直打 agent hijacking/MCP/红队/测试覆盖。今天注册 HotCRP，选定 full(≤8页)或 short(≤4页) 匿名稿，把 TOPOSHIELD/评测工作改写成威胁模型+实验证据稿，12/11 AoE 前投 stala27.hotcrp.com。"
   },
   {
     title: "Apart Research · Agent Attribution Hackathon",
@@ -143,20 +132,31 @@ const OPPORTUNITIES = [
     deadline: "2026-12-11 至 2026-12-13",
     deadlineLabel: "12/11–13 线上（提交截止 12/13 AoE；另有 Tel Aviv / London / Melbourne jam site）",
     matchScore: 5,
-    status: "开放报名（约13天）",
+    status: "开放报名（约12天）",
     link: "https://apartresearch.com/sprints/agent-attribution-2026",
-    note: "区分 rogue agent vs 人控 agent 的归因/检测/逃逸，直打 agent security。今天报名；日程 Threat Intel（12/4）→Attribution（12/11），预写 1 页 attribution classifier 提纲。"
+    note: "区分 rogue agent vs 人控 agent 的归因/检测/逃逸，直打 agent security。今天报名；日程 Threat Intel/SafeOSE（12/4）→Attribution（12/11），预写 1 页 attribution classifier 提纲。"
+  },
+  {
+    title: "NDSS 2027 Workshop · LAST-X（LLM Assisted Security and Trust Exploration）【新增】",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-15",
+    deadlineLabel: "投稿截止 12/15（约16天）；通知 2027-01-20；camera-ready 01/30；会期随 NDSS 2027 首尔；HotCRP：lastx2027.hotcrp.com；≤10 页 IEEE 双栏双盲",
+    matchScore: 4,
+    status: "开放中（约16天）【新增】",
+    link: "https://www.ndss-symposium.org/ndss2027/submissions/cfp-last-x/",
+    note: "LLM 辅助 fuzzing/代码分析/安全 agent——若手里有「用 LLM 做安全」的工具链或案例，优先于纯治理向。今天建 HotCRP 档案，把可复现实验压成 ≤10 页匿名稿，12/15 前投出。"
   },
   {
     title: "'挑战杯'第二十届全国大学生课外学术科技作品竞赛（2027 届）",
     type: "竞赛",
     tags: ["A", "D"],
     deadline: "2026 年内校级选拔陆续启动（各校不同，通常 11 月前后），国赛在 2027 年",
-    deadlineLabel: "多校校级选拔持续推进（阜阳师范学院材料报送至 12/4 17:00【新】；南航申报书 11/16–12/8、作品上交 12/17–18；华南理工作品提交至 11/30；无锡学院材料 11/30；深技大 AI 学院院赛材料 11/25 已过、校复赛材料 12/7；广西医科大学学院汇总至 11/30 18:00；黄山学院报送约 11/30；中石油（北京）报名至 12/10 23:00；立信申报书约 12/16；西南石油经管院 12/15 17:00；东北大学秦皇岛分校报名至 12/20；信阳师院学院报送至 12/18；合肥工大学院报送 12/28；上海第二工业大学校级报名至 2027-01-04），需主动联系学院确认本校时间表",
+    deadlineLabel: "多校校级选拔持续推进（淮安大学学院材料至 11/30 17:00【新】；阜阳师范学院材料报送至 12/4 17:00；南航申报书 11/16–12/8、作品上交 12/17–18；华南理工作品提交至 11/30；无锡学院材料 11/30；深技大 AI 学院院赛材料 11/25 已过、校复赛材料 12/7；广西医科大学学院汇总至 11/30 18:00；黄山学院报送约 11/30；中石油（北京）报名至 12/10 23:00；首经贸国际经管院内提交至 12/12 20:00【新】；立信申报书约 12/16；西南石油经管院 12/15 17:00；东北大学秦皇岛分校报名至 12/20；信阳师院学院报送至 12/18；合肥工大学院报送 12/28；上海第二工业大学校级报名至 2027-01-04），需主动联系学院确认本校时间表",
     matchScore: 5,
     status: "校级选拔阶段（因校而异）",
     link: "https://www.tiaozhanbei.net/timing",
-    note: "你是上一届全国唯一冠军：今天立刻问学院团委第二十届校内选拔截止日与申报书模板；若在阜阳师大盯 12/4 17:00 学院报送；若在南航对标申报书窗至 12/8；若在中石油（北京）盯第二课堂至 12/10 23:00。"
+    note: "你是上一届全国唯一冠军：今天立刻问学院团委第二十届校内选拔截止日与申报书模板；若在淮安大学盯 11/30 17:00 学院报送；若在阜阳师大盯 12/4 17:00；若在中石油（北京）盯第二课堂至 12/10 23:00。"
   },
   {
     title: "BlueDot Impact · Technical AI Safety Project Sprint",
@@ -165,20 +165,20 @@ const OPPORTUNITIES = [
     deadline: "2026-12-27",
     deadlineLabel: "申请至 12/27；项目期 2027-01-04 至 02-07（5 周 part-time，约 25h）；优先录取 Technical AI Safety 课程毕业生；可申请 Rapid Grants 算力",
     matchScore: 5,
-    status: "开放中（约29天）",
+    status: "开放中（约28天）",
     link: "https://bluedot.org/courses/technical-ai-safety-project",
     note: "把 agent 安全/评测想法做成可公开小项目的结构化冲刺。建议先申 Technical AI Safety course（至 11/29/12/6），再在 12/27 前投本 sprint；准备 1 页项目设想（问题/方法/可交付物）与可编码证据。"
   },
   {
-    title: "WASST 2027 · Security, Safety, and Trust for Agents on the Web（The Web Conference）【新增】",
+    title: "WASST 2027 · Security, Safety, and Trust for Agents on the Web（The Web Conference）",
     type: "会议 Workshop",
     tags: ["A", "B", "C"],
     deadline: "2027-01-04",
-    deadlineLabel: "OpenReview 投稿截止 2027-01-04 00:00 UTC（约37天）；通知 02/01；终稿 02/16；会期 05/10–11 都柏林（WWW 2027）；支持 archival(≤8/4页) 与 non-archival(≤8页) 双轨",
+    deadlineLabel: "OpenReview 投稿截止 2027-01-04 00:00 UTC（约36天）；通知 02/01；终稿 02/16；会期 05/10–11 都柏林（WWW 2027）；支持 archival(≤8/4页) 与 non-archival(≤8页) 双轨",
     matchScore: 5,
-    status: "开放中（约37天）【新增】",
+    status: "开放中（约36天）",
     link: "https://www-agent-sec.github.io/",
-    note: "WWW 附属、主题覆盖 web agent 的 prompt injection/工具链/MCP/归因——与 Apart Attribution 可前后衔接。今天建 OpenReview 档案并选定 archival 或 non-archival；把 agent 攻防/评测草稿按 ACM sigconf 匿名化，1/4 00:00 UTC 前投出。"
+    note: "WWW 附属、主题覆盖 web agent 的 prompt injection/工具链/MCP/归因——与 Apart Attribution / SafeOSE 可前后衔接。今天建 OpenReview 档案并选定 archival 或 non-archival；把 agent 攻防/评测草稿按 ACM sigconf 匿名化，1/4 00:00 UTC 前投出。"
   },
   {
     title: "ICML 2027",
@@ -187,7 +187,7 @@ const OPPORTUNITIES = [
     deadline: "2027-01-14 / 2027-01-22",
     deadlineLabel: "提交系统 1/8 开放；摘要 1/14 AoE；正文 1/22 AoE；一阶段拒稿 2/23；最终通知 5/3；会期 2027-08-02–04（Workshop 8/5–6）",
     matchScore: 5,
-    status: "开放中（距摘要约47天；官网已公布 Dates）",
+    status: "开放中（距摘要约46天；官网已公布 Dates）",
     link: "https://icml.cc/Conferences/2027/Dates",
     note: "官网已锁定摘要/正文节点。把 reasoning/安全方向下一篇主会目标对准 ICML；本周列可投稿工作清单，并在 1/8 前提前建好 OpenReview 账号。"
   },
@@ -198,11 +198,11 @@ const OPPORTUNITIES = [
     type: "导师匹配 Mentorship",
     tags: ["A", "B", "C"],
     deadline: "2026-12-16 / 2027-01-13",
-    deadlineLabel: "官网已锁定：学员申请 12/16 开放–1/13 截止；导师/机构申请现开至 11/30（约2天）；EOI 可先填",
+    deadlineLabel: "官网已锁定：学员申请 12/16 开放–1/13 截止；导师/机构申请现开至 11/30（约1天）；EOI 可先填",
     matchScore: 5,
-    status: "关注中（Fall 已关；Spring 12/16 开窗；导师窗约2天）",
+    status: "关注中（Fall 已关；Spring 12/16 开窗；导师窗约1天）",
     link: "https://sparai.org/",
-    note: "11/28 复核：学员窗仍锁定 12/16–1/13；导师/机构窗仍开至 11/30。立刻点 Express interest；AISC 队员窗（至 11/29）可并行；材料按 Security/Technical 赛道准备。"
+    note: "11/29 复核：学员窗仍锁定 12/16–1/13；导师/机构窗仍开至 11/30。立刻点 Express interest；AISC 队员窗（今天截止）可并行；材料按 Security/Technical 赛道准备。"
   },
   {
     title: "PRISM AI Safety Research Fellowship 2027（Fellow EOI）",

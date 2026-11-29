@@ -1,7 +1,46 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-11-28";
+const ARCHIVE_UPDATED = "2026-11-29";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "AAAI-27 Workshop · Agentic Laboratories（Agentic Labs）",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-11-28",
+    deadlineLabel: "官网 Nov 27 23:00 AoE 已过；OpenReview due ≈11/28 11:00 UTC；11/29 复核 InvitationExpired；通知约 12/2；会期 2027-02-22/23 蒙特利尔",
+    matchScore: 5,
+    status: "已截止（OR InvitationExpired）",
+    link: "https://siavashhkh.github.io/agentic-labs-aaai27/",
+    note: "投稿窗已关。若已投：等约 12/2 通知；未投则改打 AICS fast track（约 12/2）、STALA（12/11）与 SafeOSE Paper（12/10）。",
+    archivedAt: "2026-11-29",
+    archiveReason: "OpenReview InvitationExpired（due ≈11/28 11:00 UTC）"
+  },
+  {
+    title: "AAAI-27 Workshop · LoyalAgents（Who Does Your AI Agent Work For?）",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-11-28",
+    deadlineLabel: "官网 Nov 27 AoE 已过；OpenReview due ≈11/28 11:59 UTC；11/29 复核 InvitationExpired；通知 12/9；camera-ready 1/15；会期 2027-02-22/23 蒙特利尔",
+    matchScore: 5,
+    status: "已截止（OR InvitationExpired）",
+    link: "https://loyalagents.github.io/aaai27/",
+    note: "投稿窗已关。若已投：等 12/9 通知；未投则改打 STALA（12/11）、SafeOSE Paper（12/10）与 WASST（1/4）。",
+    archivedAt: "2026-11-29",
+    archiveReason: "OpenReview InvitationExpired（due ≈11/28 11:59 UTC）"
+  },
+  {
+    title: "AAAI-27 Workshop · LAUT（LLM Agents Under Threat in Cyberspace）",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-11-28",
+    deadlineLabel: "官网 Nov 27 AoE 已过；OpenReview due ≈11/28 11:59 UTC；11/29 复核 InvitationExpired；通知 12/2；会期 2027-02-22/23 蒙特利尔",
+    matchScore: 5,
+    status: "已截止（OR InvitationExpired）",
+    link: "https://llm-agents-under-threat.github.io/",
+    note: "投稿窗已关。若已投：等 12/2 通知；未投则改打 STALA（12/11）与 SafeOSE Hackathon（至 12/4）。",
+    archivedAt: "2026-11-29",
+    archiveReason: "OpenReview InvitationExpired（due ≈11/28 11:59 UTC）"
+  },
   {
     title: "BlueDot Impact · Frontier AI Governance Course（下一期 cohort）",
     type: "演讲/论坛",
