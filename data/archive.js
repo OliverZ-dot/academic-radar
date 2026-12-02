@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-11-30";
+const ARCHIVE_UPDATED = "2026-12-02";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "AI Safety Camp · Virtual 2027（第12届 · 队员申请）",
+    type: "导师匹配 Mentorship",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-20",
+    deadlineLabel: "队员申请已于 11/29 截止；队长选人至 12/20；Opening weekend 2027-01-09/10；项目期 01-12 至 04-23；Final presentations 04-24–26（线上，≥10h/周）",
+    matchScore: 5,
+    status: "已截止（等队长选人至12/20·主列表腾位）",
+    link: "https://www.aisafety.camp/",
+    note: "队员窗已关。若已投：盯邮箱等 12/20 前项目队长选人通知；未投则改盯 AIM Fellowship（至 12/18）、SPAR Fellow（12/16 开窗）与 BlueDot Project Sprint（至 12/27）。",
+    archivedAt: "2026-12-02",
+    archiveReason: "队员申请窗已关；为主列表腾位给 AIM Safety Fellowship Cohort 1"
+  },
   {
     title: "Lexsi · AI Safety and Alignment Hackathon（× Cohere Labs / Hugging Face）",
     type: "黑客松/演讲",
