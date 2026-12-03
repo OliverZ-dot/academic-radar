@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-02";
+const ARCHIVE_UPDATED = "2026-12-03";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "AAAI-27 Workshop · AICS（AI Cyber Security）· Fast Track",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-02",
+    deadlineLabel: "常规投稿 OR InvitationExpired；AAAI 拒稿 fast track 标称 12/2 AoE（≈12/3 11:59 UTC）；OpenReview Fast_Track invitation 连续多日 404/未发布；通知原定 12/11；会期 2027-02 蒙特利尔",
+    matchScore: 5,
+    status: "已截止（Fast Track 通道未发布·主列表腾位）",
+    link: "http://aics.site/AICS2027/cfp.html",
+    note: "Fast Track 投稿通道始终未在 OpenReview 发布。未投则改打 STALA（12/11）、SafeOSE Paper（12/13）与 WASST（1/4）；若官网晚开临时通道，可回归档条目跟进。",
+    archivedAt: "2026-12-03",
+    archiveReason: "Fast Track OR invitation 仍 404/未发布；为主列表腾位给 CCF-INFORSEC 深圳论坛"
+  },
   {
     title: "AI Safety Camp · Virtual 2027（第12届 · 队员申请）",
     type: "导师匹配 Mentorship",
