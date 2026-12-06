@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-03";
+const ARCHIVE_UPDATED = "2026-12-06";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "NDSS SafeOSE '27 · Open-Source AI Security Hackathon",
+    type: "黑客松/演讲",
+    tags: ["B", "C", "D"],
+    deadline: "2026-12-05",
+    deadlineLabel: "截止 12/5 AoE（HotCRP sub ≈12/5 06:59 EST / 11:59 UTC 已过；系统仍可能短暂显示 open:true）；HotCRP：safeose27-hackathon.hotcrp.com；一等奖 $2500；优胜可受邀 NDSS SafeOSE 报告并进会刊；会期 2027-03-22 首尔",
+    matchScore: 5,
+    status: "已截止（主列表腾位）",
+    link: "https://safe-ose.github.io/hackathons.html",
+    note: "Hackathon 窗已关。若已交：等评审/邀请通知；未交则改打 SafeOSE Paper（12/13 AoE）、Apart Attribution（12/11–13）与 STALA（12/11）。",
+    archivedAt: "2026-12-06",
+    archiveReason: "投稿截止已过；为主列表腾位给 MATS Summer 2027（12/17 开窗）"
+  },
   {
     title: "AAAI-27 Workshop · AICS（AI Cyber Security）· Fast Track",
     type: "会议 Workshop",
