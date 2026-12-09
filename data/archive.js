@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-06";
+const ARCHIVE_UPDATED = "2026-12-09";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "AAAI-27 Student Scholar / Volunteer Program",
+    type: "Travel Grant",
+    tags: ["B", "C", "D"],
+    deadline: "2026-12-04",
+    deadlineLabel: "申请窗 11/30–12/4 11:59 PM ET（≈12/5 04:59 UTC）已过；需全日制在读 + AAAI 会员 + 已向会议投稿 + 导师推荐信；会期 2027-02-16–23 蒙特利尔",
+    matchScore: 4,
+    status: "已截止（主列表腾位）",
+    link: "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/",
+    note: "窗已关。若已交：等结果；未交则改打 STALA（12/11）、SafeOSE（12/13）与 Agents in the Wild（12/14 开窗），并把 travel grant 材料模板留给后续顶会。",
+    archivedAt: "2026-12-09",
+    archiveReason: "申请截止已过；为主列表腾位给 Agents in the Wild @ ICLR 2027（12/7 已录取）"
+  },
   {
     title: "NDSS SafeOSE '27 · Open-Source AI Security Hackathon",
     type: "黑客松/演讲",
