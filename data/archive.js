@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-18";
+const ARCHIVE_UPDATED = "2026-12-19";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "SafeVoiceAgents @ ICLR 2027（Voice Agent Safety）【已录取】",
+    type: "会议 Workshop",
+    tags: ["A", "B"],
+    deadline: "2027-01-25",
+    deadlineLabel: "ICLR 已录取；CFP 已发；暂定截稿 1/25（日期暂定，以官网最终表为准）；通知 2/24；camera-ready 3/26；OpenReview 即将开放；Full ≤8 页 / Tiny ≤4 页，非 archival",
+    matchScore: 4,
+    status: "开放中（主列表腾位归档）",
+    link: "https://safevoiceagents.com/call-for-papers",
+    note: "偏 voice agent 安全，对口度低于 SpaVLE/AIWILD。有余力再写 Tiny(≤4页) 多模态安全负结果；优先保 SpaVLE / Agents in the Wild / WASST。",
+    archivedAt: "2026-12-19",
+    archiveReason: "对口偏 voice；主列表腾位给 SpaVLE @ ICLR 2027（空间/具身/VLA，OR 已开）"
+  },
   {
     title: "SAFE-SEARCH @ ECIR 2027（Conversational/Agent Search Safety）",
     type: "会议 Workshop",
