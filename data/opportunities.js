@@ -1,30 +1,52 @@
-// 机会数据源。每日自动化更新于 2026-12-19：基于 12/18 分支；【新增】SpaVLE @ ICLR 2027（空间/具身/VLA，OR 已开，截稿 1/25 AoE ≈01/26 11:59 UTC）腾位替换 SafeVoiceAgents（偏 voice→归档）；【关键】AIM 已截止（12/18 23:59 KST，官网 Applications closed）；CCF-INFORSEC 今日深圳举办（报名已截止）；BlueDot AGI Strategy 明日 12/20 截止；PRISM Q&A 明日 12/20 16:00 UTC；LAST-X CFP grace 至明日 12/20；挑战杯增补西安交大腾飞杯报名至 1/8、华科电信院赛至 1/4、南财红山至 12/25；Apart Attribution/SafeOSE 过期未满7天（约 12/20–21 归档）、STALA/LAST-X 未满7天→留主列表；SEA OR 仍 TBA；Verifiable Agent Safety 仍 watch（portal TBA）；主列表 25 条。
+// 机会数据源。每日自动化更新于 2026-12-20：基于 12/19 分支；【新增】ACL ARR 2027 January（ACL 2027 最后一轮 ARR，截稿 1/4 AoE）+ Apart Iberia Hackathon（1/29–31，Lisbon/Madrid/Barcelona）；【归档】Apart Attribution（过期≈7天）与 CCF-INFORSEC（昨日已办·腾位）；【关键】BlueDot AGI Strategy / PRISM Q&A / LAST-X grace【今日】；挑战杯增补东北大学秦皇岛分校申报【今日】至 12/20；SafeOSE 约明日归档、STALA/LAST-X/AIM 未满7天留主列表；SEA OR 仍 404；Verifiable Agent Safety portal 仍 TBA；字节 Seed 对口岗仍在招；主列表 25 条。
 // tags: A=学术产出 B=公开曝光 C=资源网络 D=履历里程碑
-const LAST_UPDATED = "2026-12-19";
+const LAST_UPDATED = "2026-12-20";
 
 const OPPORTUNITIES = [
   // ---- 今日最紧迫 / 近窗 ----
   {
-    title: "CCF-INFORSEC 网络空间安全前沿创新论坛（深圳）【今日举办】",
-    type: "论坛/演讲",
-    tags: ["B", "C"],
-    deadline: "2026-12-18 / 2026-12-19",
-    deadlineLabel: "报名已于 12/18 截止；【今日】论坛 12/19 深圳塘朗城君璞酒店；主题「智能体时代安全研究的范式变革与前沿机遇」；同日备选：YOCSEF合肥「AI科创生态下学术诚信」特别观点论坛（14:00–17:30，腾讯会议 644-118-581 / 密码 448769，对口度低于本条）",
-    matchScore: 5,
-    status: "今日举办（报名已截止）",
-    link: "https://ccf.org.cn/inforsec2026",
-    note: "若已报名：今天到场并列 3 个想认识的讲者/老师；未报名则改听同日合肥 YOCSEF 线上会（会议号见 deadlineLabel），或把人脉目标转到 PRISM 12/20 Q&A。"
-  },
-  {
-    title: "BlueDot Impact · Technical AI Safety Course（下一期 cohort）【AGI Strategy 明日截止】",
+    title: "BlueDot Impact · Technical AI Safety Course（下一期 cohort）【AGI Strategy 今日截止】",
     type: "演讲/论坛",
     tags: ["A", "B", "C"],
     deadline: "2026-12-20 / 2026-12-27 / 2027-01-10 / 2027-01-17",
-    deadlineLabel: "【明日】AGI Strategy intensive 12/28–1/1 与 part-time 12/28–1/31 申请至 12/20；Technical AI Safety intensive 1/4–9 申请至 12/27；part-time 1/18–2/28 申请至 1/10；intensive 1/25–30 申请至 1/17；同页 Frontier AI Governance / Biosecurity 亦至 12/27；免费；需具备 LLM 训练/微调基础",
+    deadlineLabel: "【今日】AGI Strategy intensive 12/28–1/1 与 part-time 12/28–1/31 申请至 12/20；Technical AI Safety intensive 1/4–9 申请至 12/27；part-time 1/18–2/28 申请至 1/10；intensive 1/25–30 申请至 1/17；同页 Frontier AI Governance / Biosecurity 亦至 12/27；免费；需具备 LLM 训练/微调基础",
     matchScore: 5,
-    status: "开放中（AGI Strategy 明日截止；Technical 至12/27）",
+    status: "开放中（AGI Strategy 今日截止；Technical 至12/27）",
     link: "https://bluedot.org/courses/technical-ai-safety",
-    note: "明天前先把 AGI Strategy（至 12/20）低成本热身投掉；对口主线仍是今天改投 Technical AI Safety 1/4–9 intensive（至 12/27）并同步申 Project Sprint。"
+    note: "今天结束前先把 AGI Strategy（至 12/20）低成本热身投掉；对口主线同步申 Technical AI Safety 1/4–9 intensive（至 12/27）并一起投 Project Sprint。"
+  },
+  {
+    title: "PRISM AI Safety Research Fellowship 2027（Fellow）【今日 Q&A】",
+    type: "导师匹配 Mentorship",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-30 / 2027-01-08",
+    deadlineLabel: "Fellow 申请已开–1/8 截止；优先截止 Priority deadline 12/30（约10天）；官网 January 2027 Projects 已上线（含 Red-Teaming Multi-Agent / RSI multi-agent / Physical AI misalignment 等）；Mentor 窗已过；项目期 2027-01-31 至 05-23（远程，≥20h/周）；【今日】Q&A 12/20 16:00 UTC，另有 12/27 08:00 UTC",
+    matchScore: 5,
+    status: "开放中（优先截止12/30）",
+    link: "https://prism-research.org/",
+    note: "今天 16:00 UTC 前 RSVP 并参加 Q&A；同时打开 See Projects 优先勾 Red-Teaming Multi-Agent / RSI Multi-Agent / Physical AI Misalignment，手写动机+一页代码/评测证据，冲 12/30 优先截止。"
+  },
+  {
+    title: "NDSS 2027 Workshop · LAST-X（LLM Assisted Security and Trust Exploration）【已截止·grace 今日结束】",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-15",
+    deadlineLabel: "HotCRP /deadlines 已 Past：Submission deadline Wednesday Dec 16, 2026, 6:59:59 AM EST（=12/15 23:59 AoE ≈12/16 11:59 UTC 已过）；CFP 写 grace period until Dec 20【今日结束】；通知约 2027-01-15；camera-ready 01/30；≤10 页 IEEE 双栏双盲",
+    matchScore: 4,
+    status: "已截止（过期未满7天·留主列表）",
+    link: "https://www.ndss-symposium.org/ndss2027/submissions/cfp-last-x/",
+    note: "主截止已过。若已投：记下 1/15 通知日并准备 camera-ready；未投且仍想试 grace：【今天结束前】邮件问 PC 是否仍收，否则改打 Agents in the Wild / SpaVLE / WASST / HotSoS / ACL ARR。"
+  },
+  {
+    title: "'挑战杯'第二十届全国大学生课外学术科技作品竞赛（2027 届）【东秦今日截止】",
+    type: "竞赛",
+    tags: ["A", "D"],
+    deadline: "2026 年内校级选拔陆续启动（各校不同，通常 11 月前后），国赛在 2027 年",
+    deadlineLabel: "多校校级选拔持续推进（【今日】东北大学秦皇岛分校扫码申报至 12/20；北京石油化工学院申报窗 12/18–25；南京财经大学红山学院校赛材料至 12/25；华东师大校团委汇总至 12/21；常州大学项目征集至 12/25；山东大学药学院种子信息至 12/23、管理学院种子至 12/28/院赛材料至 1/8；山大公卫创新大赛院报名至 12/26；合肥工大 12/28；西安交通大学第38届腾飞杯报名至 2027-01-08、作品申报至 2/22；华中科技大学电信学院院赛材料至 2027-01-04；南京医科大学康达院内至 2027-01-08 16:00；上海第二工业大学厚技杯至 2027-01-04；上海大学机自学院至 2027-01-13；南京工程学院院赛至 2027-01-15；清华第45届校赛报名已开；中国国际大学生创新大赛（2027）上海二工大选拔报名至 1/11、山大公卫至 12/26、山大哲社种子至 12/28）",
+    matchScore: 5,
+    status: "校级选拔阶段（因校而异）",
+    link: "https://www.tiaozhanbei.net/timing",
+    note: "你是上一届全国唯一冠军：今天立刻问学院团委第二十届校内截止日与申报书模板；若在东秦今天 12/20 前扫码填报（QQ群 1043583219）；若在北石化抓紧 12/18–25 申报窗；若在华科电信 1/4 前把材料发 eic_kc@163.com；若在西交大先完成 1/8 前腾飞杯系统报名。"
   },
   {
     title: "AIM Safety Fellowship · Cohort 1（Feb 2027）【已截止】",
@@ -38,22 +60,11 @@ const OPPORTUNITIES = [
     note: "申请窗已关。若已投：记下 12/31 决定日并准备 1 月入职材料；未投则把 Defensive/Offensive 方向动机改写成 SPAR/MATS/PRISM 近窗申请，勿空等下一轮。"
   },
   {
-    title: "PRISM AI Safety Research Fellowship 2027（Fellow）",
-    type: "导师匹配 Mentorship",
-    tags: ["A", "B", "C"],
-    deadline: "2026-12-30 / 2027-01-08",
-    deadlineLabel: "Fellow 申请已开–1/8 截止；优先截止 Priority deadline 12/30（约11天）；官网 January 2027 Projects 已上线（含 Red-Teaming Multi-Agent / RSI multi-agent / Physical AI misalignment 等）；Mentor 窗已过；项目期 2027-01-31 至 05-23（远程，≥20h/周）；【明日】Q&A 12/20 16:00 UTC，另有 12/27 08:00 UTC",
-    matchScore: 5,
-    status: "开放中（优先截止12/30）",
-    link: "https://prism-research.org/",
-    note: "今天打开 See Projects：优先勾 Red-Teaming Multi-Agent / RSI Multi-Agent / Physical AI Misalignment，手写动机+一页代码/评测证据并投出；同步 RSVP【明日】12/20 Q&A，冲 12/30 优先截止。"
-  },
-  {
     title: "MATS（ML Alignment Transparency & Security）Summer 2027 · 学员申请【Streams 已上线】",
     type: "导师匹配 Mentorship",
     tags: ["A", "B", "C", "D"],
     deadline: "2026-12-17 / 2027-01-10",
-    deadlineLabel: "官网确认：学员申请 12/17 开放–1/10 EOD AoE 截止（约22天）；Summer 页脚「Applications Open」+ streams 已上线（含 Empirical/Systems Security 等；「Applications are now closed」为隐藏条件块可忽略）；项目期 2027-06-01 至 08-20（Berkeley/London，约12周，$19.2k stipend+$24k 算力+食宿/旅费，J-1 可申）；Stage 2 约 1 月中下旬；Offer 约 3 月中",
+    deadlineLabel: "官网确认：学员申请 12/17 开放–1/10 EOD AoE 截止（约21天）；Summer 页脚「Applications Open」+ streams 已上线（含 Empirical/Systems Security 等；「Applications are now closed」为隐藏条件块可忽略）；项目期 2027-06-01 至 08-20（Berkeley/London，约12周，$19.2k stipend+$24k 算力+食宿/旅费，J-1 可申）；Stage 2 约 1 月中下旬；Offer 约 3 月中",
     matchScore: 5,
     status: "开放中（至1/10·Streams已上线）",
     link: "https://www.matsprogram.org/apply",
@@ -64,22 +75,11 @@ const OPPORTUNITIES = [
     type: "导师匹配 Mentorship",
     tags: ["A", "B", "C"],
     deadline: "2027-01-13",
-    deadlineLabel: "官网确认 Fellow applications are open，截止 1/13 AoE（约25天）；项目页 /projects/sp27/ 已上线；项目期 2027-02-08 至 05-10，Demo Day 05/15；决定 2/1；Fellow 申请禁用 AI 代写；可多项目申请并可编辑至截止",
+    deadlineLabel: "官网确认 Fellow applications are open，截止 1/13 AoE（约24天）；项目页 /projects/sp27/ 已上线；项目期 2027-02-08 至 05-10，Demo Day 05/15；决定 2/1；Fellow 申请禁用 AI 代写；可多项目申请并可编辑至截止",
     matchScore: 5,
     status: "开放中（至1/13）",
     link: "https://sparai.org/projects/sp27/",
     note: "今天打开 /projects/sp27/：优先勾 Multi-Agent Security、Honeypots for AI Agent Security、Agent Monitoring、Graph-Guided Event Discovery for Distributed Agent Attacks 等对口题，手写（禁用 AI）投 forms.sparai.org/spar/mentee-app，勿拖到 1/13。"
-  },
-  {
-    title: "'挑战杯'第二十届全国大学生课外学术科技作品竞赛（2027 届）",
-    type: "竞赛",
-    tags: ["A", "D"],
-    deadline: "2026 年内校级选拔陆续启动（各校不同，通常 11 月前后），国赛在 2027 年",
-    deadlineLabel: "多校校级选拔持续推进（北京石油化工学院申报窗 12/18–25；南京财经大学红山学院校赛材料至 12/25；华东师大校团委汇总至 12/21；常州大学项目征集至 12/25；山东大学药学院种子信息至 12/23、管理学院种子至 12/28/院赛材料至 1/8；山大公卫创新大赛院报名至 12/26；合肥工大 12/28；西安交通大学第38届腾飞杯报名至 2027-01-08、作品申报至 2/22；华中科技大学电信学院院赛材料至 2027-01-04；南京医科大学康达院内至 2027-01-08 16:00；上海第二工业大学厚技杯至 2027-01-04；上海大学机自学院至 2027-01-13；南京工程学院院赛至 2027-01-15；清华第45届校赛报名已开；中国国际大学生创新大赛（2027）上海二工大选拔报名至 1/11、山大公卫至 12/26、山大哲社种子至 12/28）",
-    matchScore: 5,
-    status: "校级选拔阶段（因校而异）",
-    link: "https://www.tiaozhanbei.net/timing",
-    note: "你是上一届全国唯一冠军：今天立刻问学院团委第二十届校内截止日与申报书模板；若在北石化抓紧 12/18–25 申报窗；若在华科电信 1/4 前把材料发 eic_kc@163.com；若在西交大先完成 1/8 前腾飞杯系统报名；同步问本院是否启动创新大赛（2027）校选。"
   },
   {
     title: "BlueDot Impact · Deep Field Fellowship（SF 全职）【首轮已过·下一轮】",
@@ -93,15 +93,37 @@ const OPPORTUNITIES = [
     note: "锁 3/8–4/30 轮并倒排签证：先起草三道手写短答+3 分钟视频，1/24 前投；确认能全职赴 SF 八周，勿与 SPAR/MATS 时间硬撞。"
   },
   {
-    title: "NDSS 2027 Workshop · LAST-X（LLM Assisted Security and Trust Exploration）【已截止·grace 明日结束】",
+    title: "ACL ARR 2027 January（ACL 2027 最后一轮 ARR）【新增】",
+    type: "顶会",
+    tags: ["A", "D"],
+    deadline: "2027-01-04",
+    deadlineLabel: "ARR January 2027 截稿 1/4 AoE（约15天；亦为 ACL 2027 可提交的最后一轮 ARR）；审稿人注册 1/6；作者回复 2/14–18；meta-review 3/9；ACL commitment 3/15；录用通知 5/7；会期 2027-08-20–22；OpenReview：aclweb.org/ACL/ARR/2027/January",
+    matchScore: 5,
+    status: "开放中（约15天）",
+    link: "https://2027.aclweb.org/calls/main/",
+    note: "若手头有 LLM reasoning / agent / safety 成稿，这是进 ACL 2027 的最后 ARR 窗口。今天核对全体作者 OR+ORCID，按 ARR 模板匿名化，1/4 前投 https://openreview.net/group?id=aclweb.org/ACL/ARR/2027/January，并预留 1/6 审稿人注册。"
+  },
+  {
+    title: "BlueDot Impact · Technical AI Safety Project Sprint",
+    type: "导师匹配 Mentorship",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-27",
+    deadlineLabel: "申请至 12/27 23:59 AoE（约7天）；项目期 2027-01-04 至 02-07（5 周 part-time，约 25h）；优先录取 Technical AI Safety 课程毕业生；可申请 Rapid Grants 算力",
+    matchScore: 5,
+    status: "开放中（约7天）",
+    link: "https://bluedot.org/courses/technical-ai-safety-project",
+    note: "把 agent 安全/评测想法做成可公开小项目。今天同步申 1/4–9 Technical AI Safety intensive（至 12/27），并准备 1 页项目设想（问题/方法/可交付物），12/27 前投本 sprint。"
+  },
+  {
+    title: "WASST 2027 · Security, Safety, and Trust for Agents on the Web（The Web Conference）",
     type: "会议 Workshop",
     tags: ["A", "B", "C"],
-    deadline: "2026-12-15",
-    deadlineLabel: "HotCRP /deadlines 已 Past：Submission deadline Wednesday Dec 16, 2026, 6:59:59 AM EST（=12/15 23:59 AoE ≈12/16 11:59 UTC 已过）；CFP 写 grace period until Dec 20【明日结束】；通知约 2027-01-15；camera-ready 01/30；≤10 页 IEEE 双栏双盲",
-    matchScore: 4,
-    status: "已截止（过期未满7天·留主列表）",
-    link: "https://www.ndss-symposium.org/ndss2027/submissions/cfp-last-x/",
-    note: "主截止已过。若已投：记下 1/15 通知日并准备 camera-ready；未投且仍想试 grace：【明日 12/20 前】邮件问 PC 是否仍收，否则改打 Agents in the Wild / SpaVLE / WASST / HotSoS。"
+    deadline: "2027-01-04",
+    deadlineLabel: "OpenReview due 2027-01-04 00:00 UTC（约15天；OR id：ACM.org/TheWebConf/2027/Workshop/WASST/-/Submission 已确认开放）；通知 02/01；终稿 02/16；会期 05/10–11 都柏林（WWW 2027）；支持 archival(≤8/4页) 与 non-archival(≤8页) 双轨",
+    matchScore: 5,
+    status: "开放中（约15天）",
+    link: "https://www-agent-sec.github.io/",
+    note: "WWW 附属、主题覆盖 web agent 的 prompt injection/工具链/MCP/归因。今天建 OpenReview 档案并选定 archival 或 non-archival；把 agent 攻防/评测草稿按 ACM sigconf 匿名化，1/4 00:00 UTC 前投出。"
   },
   {
     title: "NDSS 2027 Workshop · STALA（Security Testing and Assurance for LLMs and Agents）【已截止】",
@@ -112,7 +134,18 @@ const OPPORTUNITIES = [
     matchScore: 5,
     status: "已截止（过期未满7天·留主列表）",
     link: "https://www.ndss-symposium.org/ndss2027/submissions/cfp-stala/",
-    note: "投稿窗已关。若已投：记下 2/1 通知日并准备 camera-ready；未投则把威胁模型+实验证据改写成 Agents in the Wild / SpaVLE / WASST 短文。"
+    note: "投稿窗已关。若已投：记下 2/1 通知日并准备 camera-ready；未投则把威胁模型+实验证据改写成 Agents in the Wild / SpaVLE / WASST / ACL ARR 短文。"
+  },
+  {
+    title: "NDSS 2027 Workshop · SafeOSE（Security, Privacy, and Trust in Open-Source Ecosystems）【已截止】",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-13",
+    deadlineLabel: "HotCRP Past：Submission deadline Sunday Dec 13, 2026, 11:59:59 PM AoE（≈12/14 11:59 UTC 已过）；通知 2027-01-27；camera-ready 02/08；会期 2027-03-22 首尔；HotCRP：safeose27.hotcrp.com；约明日（12/21）满7天归档",
+    matchScore: 5,
+    status: "已截止（过期未满7天·留主列表）",
+    link: "https://safe-ose.github.io/cfp.html",
+    note: "投稿窗已关。若已投：记下 1/27 通知日并准备 camera-ready；未投则把 MCP/A2A 权限边界材料改写成 Agents in the Wild / WASST 短文。"
   },
   {
     title: "Agents in the Wild @ ICLR 2027（第四届 · Safety/Security）【OR 已开】",
@@ -126,11 +159,11 @@ const OPPORTUNITIES = [
     note: "方向直打 agent safety/security/RSI/评测完整性。今天按 ICLR 模板起草 Regular(≤9页)或 Short(≤4页) 匿名稿，在 OpenReview AIWILD 提交；官网 https://agentwild-workshop.github.io/iclr2027/ 可对照 scope，勿等 2/1。"
   },
   {
-    title: "SpaVLE @ ICLR 2027（Space in Vision, Language, and Embodied AI）【新增·OR 已开】",
+    title: "SpaVLE @ ICLR 2027（Space in Vision, Language, and Embodied AI）【OR 已开】",
     type: "会议 Workshop",
     tags: ["A", "B", "C"],
     deadline: "2026-12-16 / 2027-01-25",
-    deadlineLabel: "OpenReview SpaVLE/-/Submission 已开（cdate 12/16；due ≈2027-01-26 11:59 UTC = 1/25 AoE，约37天）；通知 2/26；camera-ready 约 3/19；会期 2027-04-29/30 旧金山；非 archival；Regular≤9 / Short≤4 / Tiny≤2 / Spatial Failure Atlas≤2 页",
+    deadlineLabel: "OpenReview SpaVLE/-/Submission 已开（cdate 12/16；due ≈2027-01-26 11:59 UTC = 1/25 AoE，约36天）；通知 2/26；camera-ready 约 3/19；会期 2027-04-29/30 旧金山；非 archival；Regular≤9 / Short≤4 / Tiny≤2 / Spatial Failure Atlas≤2 页",
     matchScore: 5,
     status: "开放中（OpenReview 已开）",
     link: "https://openreview.net/group?id=ICLR.cc/2027/Workshop/SpaVLE",
@@ -141,64 +174,31 @@ const OPPORTUNITIES = [
     type: "会议 Workshop",
     tags: ["A", "B", "C"],
     deadline: "2027-02-01",
-    deadlineLabel: "CFP 已发（12/7）；截稿 2/1（约44天）；通知 2/26 AoE；会期 2027-04-29/30 旧金山；OpenReview 提交入口仍待公布（今日核验 /-/Submission 404）；Short ≤4 页 / Long ≤9 页，非 archival；主题含环境设计/自演化/GUI·具身·multi-agent",
+    deadlineLabel: "CFP 已发（12/7）；截稿 2/1（约43天）；通知 2/26 AoE；会期 2027-04-29/30 旧金山；OpenReview 提交入口仍待公布（今日核验 /-/Submission 404）；Short ≤4 页 / Long ≤9 页，非 archival；主题含环境设计/自演化/GUI·具身·multi-agent",
     matchScore: 4,
     status: "开放中（CFP 已发·OR TBA）",
     link: "https://sea-workshop.github.io/2027/",
     note: "对口具身/agent 环境与评测 harness：把 VLA/world model/沙箱评测或负结果压成 Short(≤4页)。今天建草稿并持续刷官网 OR 链接；若更偏安全攻防优先冲 Agents in the Wild，若更偏空间/具身优先冲 SpaVLE。"
   },
   {
-    title: "NDSS 2027 Workshop · SafeOSE（Security, Privacy, and Trust in Open-Source Ecosystems）【已截止】",
-    type: "会议 Workshop",
-    tags: ["A", "B", "C"],
-    deadline: "2026-12-13",
-    deadlineLabel: "HotCRP Past：Submission deadline Sunday Dec 13, 2026, 11:59:59 PM AoE（≈12/14 11:59 UTC 已过）；通知 2027-01-27；camera-ready 02/08；会期 2027-03-22 首尔；HotCRP：safeose27.hotcrp.com",
-    matchScore: 5,
-    status: "已截止（过期未满7天·留主列表）",
-    link: "https://safe-ose.github.io/cfp.html",
-    note: "投稿窗已关。若已投：记下 1/27 通知日并准备 camera-ready；未投则把 MCP/A2A 权限边界材料改写成 Agents in the Wild / WASST 短文。"
-  },
-  {
-    title: "Apart Research · Agent Attribution Hackathon【已截止】",
+    title: "Apart Research · AI Safety Iberia Hackathon【新增·1月底】",
     type: "黑客松/演讲",
     tags: ["B", "C"],
-    deadline: "2026-12-11 至 2026-12-13",
-    deadlineLabel: "活动 12/11–13 已结束；提交截止 12/13 23:59 AoE（≈12/14 11:59 UTC 已过）；官网 /sprints 仍无下一正式 sprint 开放报名；Iberia 本地节点约 1/29–31（Lisbon/Madrid/Barcelona，Luma 需审批）仍 watch",
-    matchScore: 5,
-    status: "已截止（过期未满7天·留主列表）",
-    link: "https://apartresearch.com/sprints/agent-attribution-2026",
-    note: "提交窗已关。若已交：盯评审与 Apart Fellowship 邀请邮件；未交则改打 SPAR/MATS/PRISM 近窗；Iberia 节点待官网正式 sprint 页再报名。"
-  },
-  {
-    title: "BlueDot Impact · Technical AI Safety Project Sprint",
-    type: "导师匹配 Mentorship",
-    tags: ["A", "B", "C"],
-    deadline: "2026-12-27",
-    deadlineLabel: "申请至 12/27 23:59 AoE（约8天）；项目期 2027-01-04 至 02-07（5 周 part-time，约 25h）；优先录取 Technical AI Safety 课程毕业生；可申请 Rapid Grants 算力",
-    matchScore: 5,
-    status: "开放中（约8天）",
-    link: "https://bluedot.org/courses/technical-ai-safety-project",
-    note: "把 agent 安全/评测想法做成可公开小项目。今天同步申 1/4–9 Technical AI Safety intensive（至 12/27），并准备 1 页项目设想（问题/方法/可交付物），12/27 前投本 sprint。"
-  },
-  {
-    title: "WASST 2027 · Security, Safety, and Trust for Agents on the Web（The Web Conference）",
-    type: "会议 Workshop",
-    tags: ["A", "B", "C"],
-    deadline: "2027-01-04",
-    deadlineLabel: "OpenReview due 2027-01-04 00:00 UTC（约16天；OR id：ACM.org/TheWebConf/2027/Workshop/WASST/-/Submission 已确认开放）；通知 02/01；终稿 02/16；会期 05/10–11 都柏林（WWW 2027）；支持 archival(≤8/4页) 与 non-archival(≤8页) 双轨",
-    matchScore: 5,
-    status: "开放中（约16天）",
-    link: "https://www-agent-sec.github.io/",
-    note: "WWW 附属、主题覆盖 web agent 的 prompt injection/工具链/MCP/归因。今天建 OpenReview 档案并选定 archival 或 non-archival；把 agent 攻防/评测草稿按 ACM sigconf 匿名化，1/4 00:00 UTC 前投出。"
+    deadline: "2027-01-29 至 2027-01-31",
+    deadlineLabel: "活动约 1/29–31（周五晚–周日）；Lisbon AI Safety Hub 与 Madrid/Barcelona 同步节点；Apart Research sprint 主题当日公布；Luma 需审批、名额有限；面向 coder/写作者/政策思考者跨学科组队",
+    matchScore: 4,
+    status: "开放报名（需审批）",
+    link: "https://luma.com/9tperzmd",
+    note: "接棒已归档的 Attribution sprint：今天先在 Luma 提交审批报名，并关注 https://www.lisbonaisafetyhub.org/events；备好可复用的 agent 安全/评测小工具，周末可远程或赴 Iberia 节点刷曝光。"
   },
   {
     title: "HotSoS 2027 · Hot Topics in the Science of Security（NSA）",
     type: "会议 Workshop",
     tags: ["A", "B", "C"],
     deadline: "2027-01-17",
-    deadlineLabel: "Workshop Papers 截止 1/17（OR due ≈01/18 05:59 UTC；约29天）；通知 02/26；线上会期 2027-04-13–15；≤4 页双盲短文；OpenReview：HotSoS.org/2027/Symposium",
+    deadlineLabel: "Workshop Papers 截止 1/17（OR due ≈01/18 05:59 UTC；约28天）；通知 02/26；线上会期 2027-04-13–15；≤4 页双盲短文；OpenReview：HotSoS.org/2027/Symposium",
     matchScore: 5,
-    status: "开放中（约29天）",
+    status: "开放中（约28天）",
     link: "https://www.sos-vo.org/news/call-papers-hotsos-2027",
     note: "NSA 赞助的 Science of Security 论坛，主题含 LLM/SI-agent 攻防、沙箱/权限——与 TOPOSHIELD 高度重合且线上易参加。今天建 OpenReview 档案，把评测/负结果压成 ≤4 页匿名短文，1/17 前投出。"
   },
@@ -207,11 +207,11 @@ const OPPORTUNITIES = [
     type: "顶会",
     tags: ["A", "D"],
     deadline: "2027-01-14 / 2027-01-22",
-    deadlineLabel: "提交系统 1/8 开放；摘要 1/14 AoE；正文 1/22 AoE；一阶段拒稿 2/23；最终通知 5/3；会期 2027-08-02–04（Workshop 8/5–6）；Financial Aid 尚未开放；G-Research 2027 顶会 travel grant 可先登记兴趣",
+    deadlineLabel: "提交系统 1/8 开放；摘要 1/14 AoE；正文 1/22 AoE；一阶段拒稿 2/23；最终通知 5/3；会期 2027-07-31–08-06（Rio）；Suggested OpenReview 账号创建至 12/31；Financial Aid 尚未开放；G-Research 2027 顶会 travel grant 可先登记兴趣",
     matchScore: 5,
-    status: "开放中（距摘要约26天；官网已公布 Dates）",
+    status: "开放中（距摘要约25天；官网已公布 Dates）",
     link: "https://icml.cc/Conferences/2027/Dates",
-    note: "官网已锁定摘要/正文节点。把 reasoning/安全方向下一篇主会目标对准 ICML；本周列可投稿工作清单，并在 1/8 前提前建好 OpenReview 账号；需要 travel 可先在 G-Research 页登记兴趣。"
+    note: "官网已锁定摘要/正文节点。把 reasoning/安全方向下一篇主会目标对准 ICML；本周列可投稿工作清单，12/31 前建好 OpenReview 账号，1/8 系统开后立刻注册摘要；需要 travel 可先在 G-Research 页登记兴趣。"
   },
 
   // ---- 实验室实习 ----
@@ -275,7 +275,7 @@ const OPPORTUNITIES = [
     type: "实验室实习",
     tags: ["C", "D"],
     deadline: "滚动招募（2027 届校招 + 实习通道已开）",
-    deadlineLabel: "应届生面向 2026.9–2027.8 毕业；实习面向 2027.9 及以后毕业在读；「大模型安全与对齐研究实习生」对口岗仍见（北京/上海，≥3 个月；第三方 12/18 仍列在招）",
+    deadlineLabel: "应届生面向 2026.9–2027.8 毕业；实习面向 2027.9 及以后毕业在读；「大模型安全与对齐研究实习生」对口岗今日核验仍在招（北京/上海，≥3 个月）",
     matchScore: 5,
     status: "开放中",
     link: "https://seed.bytedance.com/zh/seedearlycareer",

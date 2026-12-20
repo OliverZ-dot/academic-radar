@@ -1,7 +1,33 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-19";
+const ARCHIVE_UPDATED = "2026-12-20";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "Apart Research · Agent Attribution Hackathon【已截止】",
+    type: "黑客松/演讲",
+    tags: ["B", "C"],
+    deadline: "2026-12-11 至 2026-12-13",
+    deadlineLabel: "活动 12/11–13 已结束；提交截止 12/13 23:59 AoE（≈12/14 11:59 UTC 已过）；官网 /sprints 仍无下一正式 sprint 开放报名；Iberia 本地节点约 1/29–31（Lisbon/Madrid/Barcelona）已升主列表",
+    matchScore: 5,
+    status: "已截止（过期约7天归档）",
+    link: "https://apartresearch.com/sprints/agent-attribution-2026",
+    note: "提交窗已关满约7天。若已交：继续盯评审与 Apart Fellowship 邀请；未交则改打 SPAR/MATS/PRISM 与 Iberia 1/29–31 节点。",
+    archivedAt: "2026-12-20",
+    archiveReason: "过期约7天；主列表腾位给 Apart Iberia Hackathon"
+  },
+  {
+    title: "CCF-INFORSEC 网络空间安全前沿创新论坛（深圳）【已举办】",
+    type: "论坛/演讲",
+    tags: ["B", "C"],
+    deadline: "2026-12-18 / 2026-12-19",
+    deadlineLabel: "报名已于 12/18 截止；论坛 12/19 深圳塘朗城君璞酒店已举办；主题「智能体时代安全研究的范式变革与前沿机遇」",
+    matchScore: 5,
+    status: "已举办（主列表腾位归档）",
+    link: "https://ccf.org.cn/inforsec2026",
+    note: "论坛已结束。若已到场：本周内跟进现场加到的讲者/老师；未到场则把曝光目标转到 PRISM Q&A / Iberia / YOCSEF 本地分论坛。",
+    archivedAt: "2026-12-20",
+    archiveReason: "活动已于 12/19 举办；主列表腾位给 ACL ARR 2027 January"
+  },
   {
     title: "SafeVoiceAgents @ ICLR 2027（Voice Agent Safety）【已录取】",
     type: "会议 Workshop",
