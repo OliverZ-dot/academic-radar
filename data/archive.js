@@ -1,7 +1,33 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-21";
+const ARCHIVE_UPDATED = "2026-12-22";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "NDSS 2027 Workshop · STALA（Security Testing and Assurance for LLMs and Agents）【已截止】",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-14",
+    deadlineLabel: "HotCRP Past：Submission deadline Tuesday Dec 15, 2026, 6:59:59 AM EST（=12/14 23:59 AoE ≈12/15 11:59 UTC 已过）；NDSS 官页仍写 12/11；通知 2027-02-01；camera-ready 02/19；会期 2027-03-22 首尔；HotCRP：stala27.hotcrp.com",
+    matchScore: 5,
+    status: "已截止（过期满≥7天归档）",
+    link: "https://www.ndss-symposium.org/ndss2027/submissions/cfp-stala/",
+    note: "投稿窗已关满≥7天并归档。若已投：继续盯 2/1 通知与 camera-ready；未投则主攻 Agents in the Wild / Verifiable Agent Safety / WASST / SpaVLE / ACL ARR。",
+    archivedAt: "2026-12-22",
+    archiveReason: "过期满≥7天（截稿 12/14 AoE）；腾位给 YOCSEF合肥 + Verifiable Agent Safety"
+  },
+  {
+    title: "NDSS 2027 Workshop · LAST-X（LLM Assisted Security and Trust Exploration）【已截止】",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2026-12-15",
+    deadlineLabel: "HotCRP Past：Submission deadline Wednesday Dec 16, 2026, 6:59:59 AM EST（=12/15 23:59 AoE ≈12/16 11:59 UTC 已过）；CFP grace 至 Dec 20 已结束；通知约 2027-01-15；camera-ready 01/30；≤10 页 IEEE 双栏双盲；HotCRP：lastx2027.hotcrp.com",
+    matchScore: 4,
+    status: "已截止（过期满≥7天归档）",
+    link: "https://www.ndss-symposium.org/ndss2027/submissions/cfp-last-x/",
+    note: "主截止与 grace 均已过满≥7天并归档。若已投：记下 1/15 通知日并准备 camera-ready；未投则改打 Agents in the Wild / SpaVLE / WASST / HotSoS / ACL ARR。",
+    archivedAt: "2026-12-22",
+    archiveReason: "过期满≥7天（截稿 12/15 AoE / grace 12/20）；腾位给 YOCSEF合肥 + Verifiable Agent Safety"
+  },
   {
     title: "NDSS 2027 Workshop · SafeOSE（Security, Privacy, and Trust in Open-Source Ecosystems）【已截止】",
     type: "会议 Workshop",
