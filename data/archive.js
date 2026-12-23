@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-22";
+const ARCHIVE_UPDATED = "2026-12-23";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "SEA Workshop @ ICLR 2027（Scaling Environments for LLM Agents）【腾位归档】",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2027-02-01",
+    deadlineLabel: "CFP 已发（12/7）；截稿 2/1；通知 2/26 AoE；会期 2027-04-29/30 旧金山；今日核验 OpenReview /-/Submission 仍 404；Short ≤4 页 / Long ≤9 页，非 archival；主题含环境设计/自演化/GUI·具身·multi-agent",
+    matchScore: 4,
+    status: "关注中（OR TBA·主列表腾位）",
+    link: "https://sea-workshop.github.io/2027/",
+    note: "主列表腾位给 UniWorld。OR 一开或截稿临近可升回；草稿可继续按 Short(≤4页) 准备，与 Agents in the Wild / SpaVLE / UniWorld 选题分流。",
+    archivedAt: "2026-12-23",
+    archiveReason: "主列表腾位给 UniWorld @ ICLR 2027；OR Submission 仍 404"
+  },
   {
     title: "NDSS 2027 Workshop · STALA（Security Testing and Assurance for LLMs and Agents）【已截止】",
     type: "会议 Workshop",
