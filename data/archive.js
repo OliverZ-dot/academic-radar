@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-23";
+const ARCHIVE_UPDATED = "2026-12-24";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "Verifiable Agent Safety @ ICLR 2027【OR TBA·腾位归档】",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2027-01-25 / 2027-02-01",
+    deadlineLabel: "摘要登记暂定 1/25 AoE、正文 2/1 AoE（tentative）；通知 2/26；会期 2027-04-29/30 旧金山；今日核验提交门户与模板仍 TBA（Submissions are not yet open）；非 archival；Regular 5–9 页 / Short 2–4 页；讲者含 Dawn Song / Bo Li / Alina Oprea / Max Tegmark / Jun Sun 等",
+    matchScore: 5,
+    status: "关注中（OR TBA·主列表腾位）",
+    link: "https://verifiableagentsafety.github.io/",
+    note: "主题覆盖 proof-carrying actions / 权限合约 / 可验证监控，与 TOPOSHIELD 高度契合。草稿可继续按 Short(2–4页) 准备；门户一开立刻升回主列表并投，勿等 2/1。",
+    archivedAt: "2026-12-24",
+    archiveReason: "主列表腾位给 Apart Characterizing Capability Progress Hackathon；提交门户仍 TBA"
+  },
   {
     title: "SEA Workshop @ ICLR 2027（Scaling Environments for LLM Agents）【腾位归档】",
     type: "会议 Workshop",
@@ -81,17 +94,17 @@ const ARCHIVED_OPPORTUNITIES = [
     archiveReason: "活动已于 12/19 举办；主列表腾位给 ACL ARR 2027 January"
   },
   {
-    title: "SafeVoiceAgents @ ICLR 2027（Voice Agent Safety）【已录取】",
+    title: "SafeVoiceAgents @ ICLR 2027（Voice Agent Safety）【OR 已开·维持归档】",
     type: "会议 Workshop",
     tags: ["A", "B"],
     deadline: "2027-01-25",
-    deadlineLabel: "ICLR 已录取；CFP 已发；暂定截稿 1/25（日期暂定，以官网最终表为准）；通知 2/24；camera-ready 3/26；OpenReview 即将开放；Full ≤8 页 / Tiny ≤4 页，非 archival",
+    deadlineLabel: "ICLR 已录取；OpenReview SafeVoiceAgents/-/Submission 今日核验已开（due ≈2027-01-26 11:59 UTC = 1/25 AoE）；通知 2/24；camera-ready 3/26；API credit request 至 1/15；Full ≤8 页 / Tiny ≤4 页，非 archival",
     matchScore: 4,
     status: "开放中（主列表腾位归档）",
-    link: "https://safevoiceagents.com/call-for-papers",
-    note: "偏 voice agent 安全，对口度低于 SpaVLE/AIWILD。有余力再写 Tiny(≤4页) 多模态安全负结果；优先保 SpaVLE / Agents in the Wild / WASST。",
+    link: "https://openreview.net/group?id=ICLR.cc/2027/Workshop/SafeVoiceAgents",
+    note: "OR 已开但仍偏 voice agent 安全，对口度低于 SpaVLE/AIWILD。有余力再写 Tiny(≤4页) 多模态/具身语音指令安全负结果；优先保 SpaVLE / Agents in the Wild / WASST / ACL ARR。",
     archivedAt: "2026-12-19",
-    archiveReason: "对口偏 voice；主列表腾位给 SpaVLE @ ICLR 2027（空间/具身/VLA，OR 已开）"
+    archiveReason: "对口偏 voice；主列表腾位给 SpaVLE @ ICLR 2027（空间/具身/VLA，OR 已开）；2026-12-24 确认 OR 已开但仍维持归档"
   },
   {
     title: "SAFE-SEARCH @ ECIR 2027（Conversational/Agent Search Safety）",
