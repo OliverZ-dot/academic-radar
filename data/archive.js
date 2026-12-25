@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-24";
+const ARCHIVE_UPDATED = "2026-12-25";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "AIM Safety Fellowship · Cohort 1（Feb 2027）【已截止·归档】",
+    type: "导师匹配 Mentorship",
+    tags: ["A", "B", "C", "D"],
+    deadline: "2026-12-18",
+    deadlineLabel: "官网确认 Applications for Cohort 1 are closed（截止 12/18 23:59 KST；过期≥7天）；决定仍约 12/31；入职准备 1/20–31；项目期 2027-02-01 起 3 个月；首尔办公室优先，可远程；四轨：Defensive / Offensive / Physical AI / Frontier Safety",
+    matchScore: 5,
+    status: "已截止（归档）",
+    link: "https://aim-fellowship-website.vercel.app/",
+    note: "申请窗已关。若已投：盯 12/31 决定日并准备 1 月入职材料；未投则把 Defensive/Offensive 方向动机改写进 SPAR/MATS/PRISM/Pivotal 近窗申请。",
+    archivedAt: "2026-12-25",
+    archiveReason: "截止 12/18 已过≥7天；主列表腾位给 HAI @ ICLR 2027"
+  },
   {
     title: "Verifiable Agent Safety @ ICLR 2027【OR TBA·腾位归档】",
     type: "会议 Workshop",
