@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-28";
+const ARCHIVE_UPDATED = "2026-12-29";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "Apart Research · AI Safety Iberia Hackathon【腾位归档·地理门槛】",
+    type: "黑客松/演讲",
+    tags: ["B", "C"],
+    deadline: "2027-01-27 / 2027-01-29 至 2027-01-31",
+    deadlineLabel: "LAISH 确认报名审批至 1/27；活动 1/29–31（周五–周日）；Lisbon AI Safety Hub 与 Madrid/Barcelona 同步节点；Apart Research sprint 主题当日公布；Luma 需审批；同站 LAISH Winter Fellowship（Lisbon 线下 6 周）申请至 1/25（需在里斯本）",
+    matchScore: 4,
+    status: "关注池（归档·地理门槛高）",
+    link: "https://luma.com/9tperzmd",
+    note: "里斯本线下门槛高：若近期无法赴欧，改盯线上 Apart Capability Progress（1/15–17）与国内 1/9 YOCSEF 具身 OS 论坛；若已在/能到 Iberia，再回 Luma 补审批报名。",
+    archivedAt: "2026-12-29",
+    archiveReason: "地理门槛高、匹配度相对较低；主列表腾位给 MSRA Human-Agent Interaction 研究实习（北京、可尽快投）"
+  },
   {
     title: "BlueDot Impact · Technical AI Safety Project Sprint【12/27 轮已截止·腾位归档】",
     type: "导师匹配 Mentorship",
