@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-29";
+const ARCHIVE_UPDATED = "2026-12-30";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "UniWorld @ ICLR 2027（Universal Representations · Perception/Reasoning/World Modeling）【腾位归档·OR TBA】",
+    type: "会议 Workshop",
+    tags: ["A", "B", "C"],
+    deadline: "2027-02-01",
+    deadlineLabel: "Research(≤8页) & Short/Position(≤4页) 截稿 2/1 23:59 AoE；通知 2/26；camera-ready/海报视频 3/12；会期 2027-04-29/30 旧金山；非 archival；主题含 multimodal、3D/4D、world modeling、embodied interaction；截至 12/30 UniWorld/-/Submission 仍 404（CFP 已发，OR 待开）",
+    matchScore: 5,
+    status: "关注池（归档·OR TBA）",
+    link: "https://uniworld-ai.github.io/",
+    note: "OR 仍未开且安全对口弱于新增 ASBS：改优先投 ASBS / SpaVLE / AIWILD。若更偏世界模型表征且 OR 一开，可再提升回主列表。",
+    archivedAt: "2026-12-30",
+    archiveReason: "OR 仍 404、表征对口弱于 ASBS 物理世界安全；主列表腾位给 ASBS @ ICLR 2027"
+  },
   {
     title: "Apart Research · AI Safety Iberia Hackathon【腾位归档·地理门槛】",
     type: "黑客松/演讲",
