@@ -1,7 +1,20 @@
 // 已过期超过 7 天（或为主列表腾位）的机会归档。主列表保持精简，此处仅供回溯查阅。
-const ARCHIVE_UPDATED = "2026-12-31";
+const ARCHIVE_UPDATED = "2027-01-01";
 
 const ARCHIVED_OPPORTUNITIES = [
+  {
+    title: "BlueDot Impact · Deep Field Fellowship（SF 全职）【腾位归档·签证门槛】",
+    type: "导师匹配 Mentorship",
+    tags: ["B", "C", "D"],
+    deadline: "2027-01-24 / 2027-02-28",
+    deadlineLabel: "官网现列下一轮：3/8–4/30 Apply by 24 Jan、4/12–6/4 Apply by 28 Feb、5/17–7/9 Apply by 4 Apr（2/1–3/26 首轮 Apply by 15 Dec 已过）；旧金山全职 8 周；机票/住宿/餐饮覆盖；中国籍通常无法收 transition grant/津贴，需自办访客签证；书面申请+短视频（禁用 AI 代写）",
+    matchScore: 5,
+    status: "关注池（归档·签证门槛高）",
+    link: "https://bluedot.org/programs/deep-field",
+    note: "若确定能自办赴美访客签证并全职 8 周，再回官网投 1/24 轮；否则优先 SAIGE/MATS/SPAR/Pivotal 与 USENIX SAIS 投稿准备。",
+    archivedAt: "2027-01-01",
+    archiveReason: "中国籍签证/津贴门槛高、可执行性弱于新增 USENIX SAIS '27；主列表腾位给 Secure Agentic-AI Systems 顶会 CFP（至 2/4 AoE）"
+  },
 {
     title: "微软亚洲研究院（MSRA）Visual Computing Group 研究实习生（多模态/VLM/Agent）",
     type: "实验室实习",
